@@ -10,3 +10,15 @@
 注意：
 # 本页面不一定为最新数据。
 # 作者有很多事情要做，不一定每天都能更新进度。
+
+{|
+|-
+|
+|-
+|'''姊妹项目'''
+|-
+|[https://github.com/sheep-realms/SPR-BBCodeTools/wiki SPR-BBCodeTools]<br />
+'''SPR-MediaWikiTools'''
+|-
+|
+|}
